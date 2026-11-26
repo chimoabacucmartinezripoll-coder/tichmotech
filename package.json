@@ -1,0 +1,21 @@
+{
+  "name": "tichmotech",
+  "productName": "TichmoTech",
+  "version": "1.0.0",
+  "description": "El navegador de TichmoTech",
+  "main": "main.js",
+  "author": "TichmoTech",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "41.1.1",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.tichmotech.navegador",
+    "productName": "TichmoTech",
+    "win": { "target": "nsis" }
+  }
+}
