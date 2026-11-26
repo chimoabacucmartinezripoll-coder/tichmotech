@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TichmoTech</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; display: flex; flex-direction: column; height: 100vh; }
+    #tabs { display: flex; background: #dee1e6; padding: 6px 6px 0; gap: 4px; align-items: flex-end; }
+    .tab { display: flex; align-items: center; gap: 8px; padding: 8px 10px; background: #c8ccd2;
+           border-radius: 8px 8px 0 0; cursor: pointer; width: 180px; box-sizing: border-box; }
+    .tab.activa { background: white; }
+    .titulo { flex: 1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 13px; }
+    .cerrar { font-size: 11px; padding: 2px 5px; border-radius: 50%; }
+    .cerrar:hover { background: #bbb; }
+    #nuevaTab { padding: 8px 12px; cursor: pointer; font-size: 18px; }
+    #barra { display: flex; gap: 6px; padding: 6px; background: white; border-bottom: 1px solid #ccc; }
+    #barra button { border: none; background: #eee; border-radius: 50%; width: 32px; height: 32px; cursor: pointer; font-size: 16px; }
+    #barra button:hover { background: #ddd; }
+    #url { flex: 1; border: 1px solid #ccc; border-radius: 16px; padding: 0 14px; font-size: 14px; }
+    #contenido { flex: 1; position: relative; }
+    webview { position: absolute; inset: 0; width: 100%; height: 100%; }
+    webview.oculta { display: none; }
+  </style>
+</head>
+<body>
+  <div id="tabs"><span id="nuevaTab">＋</span></div>
+  <div id="barra">
+    <button id="atras">←</button>
+    <button id="adelante">→</button>
+    <button id="recargar">⟳</button>
+    <input id="url" placeholder="Busca en Google o escribe una dirección">
+  </div>
+  <div id="contenido"></div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
